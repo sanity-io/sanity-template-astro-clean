@@ -15,7 +15,7 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "^7.1.0",
+    "@sanity/code-input": "^8.0.4",
     "@sanity/vision": "^5.20.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
